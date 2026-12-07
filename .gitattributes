@@ -1,0 +1,3 @@
+# Во всех текстовых файлах окончания строк LF (и на Windows, и на macOS),
+# чтобы не было предупреждений "LF will be replaced by CRLF" и лишних различий
+* text=auto eol=lf
