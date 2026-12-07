@@ -1,0 +1,20 @@
+# Сборка
+build/
+cmake-build-*/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+/slau
+
+# IDE
+.idea/
+.vscode/
+*.cbp
+*.depend
+*.layout
+
+# Системные
+.DS_Store
+Thumbs.db
