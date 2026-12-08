@@ -17,6 +17,10 @@ file(GLOB SLAU_SOURCES CONFIGURE_DEPENDS "${CMAKE_SOURCE_DIR}/src/*.cpp")
 add_executable(slau ${SLAU_SOURCES})
 target_include_directories(slau PRIVATE "${CMAKE_SOURCE_DIR}/include")
 
+# Примеры входных данных копируются в папку сборки, чтобы путь
+# data/input_example.txt работал при запуске и из терминала, и из CLion
+file(COPY "${CMAKE_SOURCE_DIR}/data" DESTINATION "${CMAKE_BINARY_DIR}")
+
 if(MSVC)
     target_compile_options(slau PRIVATE /W4)
 else()
