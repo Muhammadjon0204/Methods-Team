@@ -22,6 +22,7 @@ const method_info methods[] = {
     {"Gauss, pivoting by row (column swaps)", gauss_row_pivot},
     {"Gauss, full pivoting", gauss_full_pivot},
     {"Gauss, full pivoting (index arrays)", gauss_full_pivot_indexed},
+    {"Householder reflections", householder},
 };
 constexpr int method_count = sizeof(methods) / sizeof(methods[0]);
 
